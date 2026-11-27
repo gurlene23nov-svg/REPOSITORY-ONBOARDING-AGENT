@@ -362,4 +362,13 @@ vector_db/
 * Agentic code exploration workflows
 
 ---
+## Project Summary
 
+A concise overview of the project, its architecture, workflow, features and contributors.
+
+📄 **[View Project Summary (PDF)](docs/project-summary.pdf)**
+
+### Contributors
+
+- Gurlene Kaur
+- Tanvi
